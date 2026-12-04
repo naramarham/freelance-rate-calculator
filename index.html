@@ -110,6 +110,10 @@
   <p class="text-sm text-gray-400 mb-4">Let me know what tools would help your freelance business.</p>
   
   <form action="https://formspree.io/f/xyejglzl" method="POST">
+    
+    <!-- THE CUSTOM REDIRECT URL -->
+    <input type="hidden" name="_next" value="https://www.etsy.com/shop/ClearFrameCreations?utm_source=github&utm_medium=rate_calculator_feedback">
+    
     <textarea 
       name="suggestion" 
       rows="3" 
@@ -117,7 +121,6 @@
       placeholder="I would love a feature that..." 
       required></textarea>
     
-    <!-- Optional: Add the user's email so you can reply to them -->
     <input 
       type="email" 
       name="email" 
