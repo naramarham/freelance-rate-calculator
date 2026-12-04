@@ -104,6 +104,32 @@
 
     </main>
 
+<!-- Suggestion Box -->
+<div class="max-w-md mx-auto mt-8 p-6 bg-gray-800 rounded-xl border border-gray-700 shadow-lg">
+  <h3 class="text-lg font-bold text-white mb-2">Have a feature request?</h3>
+  <p class="text-sm text-gray-400 mb-4">Let me know what tools would help your freelance business.</p>
+  
+  <form action="https://formspree.io/f/xyejglzl" method="POST">
+    <textarea 
+      name="suggestion" 
+      rows="3" 
+      class="w-full bg-gray-900 text-white border border-gray-600 rounded-lg p-3 mb-4 focus:outline-none focus:border-green-400" 
+      placeholder="I would love a feature that..." 
+      required></textarea>
+    
+    <!-- Optional: Add the user's email so you can reply to them -->
+    <input 
+      type="email" 
+      name="email" 
+      class="w-full bg-gray-900 text-white border border-gray-600 rounded-lg p-3 mb-4 focus:outline-none focus:border-green-400" 
+      placeholder="Your email (optional)">
+      
+    <button type="submit" class="w-full bg-gray-700 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded-lg transition-colors">
+      Send Suggestion
+    </button>
+  </form>
+</div>
+    
     <!-- Footer CTA -->
     <div class="mt-6 w-full max-w-md text-center">
         <p class="text-sm text-gray-400 mb-3 px-4">
