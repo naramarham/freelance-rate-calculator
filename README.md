@@ -7,7 +7,7 @@
 **Stop guessing your freelance rates and going broke.** 
 The Freelance True Rate Calculator is a lightweight, strictly client-side web application designed to help independent contractors calculate their absolute minimum hourly and project rates by factoring in hidden costs like taxes, business expenses, and non-billable administrative time.
 
-🔗 **[View the Live Demo Here](#)** *(Replace '#' with your GitHub Pages link once hosted)*
+🔗 **[View the Live Demo Here](https://naramarham.github.io/freelance-rate-calculator/)**
 
 ---
 
